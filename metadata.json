@@ -1,0 +1,6 @@
+{
+  "name": "JetBot 3D Studio & Lidar Arena",
+  "description": "Mô hình 3D Robot JetBot tương tác, mô phỏng lái xe cảm biến RPLIDAR và trợ lý kỹ thuật AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
